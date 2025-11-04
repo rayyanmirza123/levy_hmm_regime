@@ -1,8 +1,8 @@
 """
 Levy-HMM BTCUSD Regime Analysis
 -------------------------------
-Author: [Your Name]
-Date: [YYYY-MM-DD]
+Author: Rayyan Mirza
+Date: 2025-11-05
 
 Description:
 This script models Bitcoin (BTC-USD) returns using a Hidden Markov Model (HMM)
